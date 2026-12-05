@@ -1,0 +1,135 @@
+{
+  "dataset_stats": {
+    "total_samples": 1137,
+    "ham_count": 567,
+    "spam_count": 570,
+    "ham_pct": 49.87,
+    "spam_pct": 50.13
+  },
+  "top_keywords": {
+    "spam": [
+      {
+        "word": "informasi",
+        "count": 215
+      },
+      {
+        "word": "nomor",
+        "count": 188
+      },
+      {
+        "word": "pin",
+        "count": 161
+      },
+      {
+        "word": "sms",
+        "count": 122
+      },
+      {
+        "word": "hubungi",
+        "count": 120
+      },
+      {
+        "word": "hadiah",
+        "count": 118
+      },
+      {
+        "word": "klik",
+        "count": 103
+      },
+      {
+        "word": "cek",
+        "count": 96
+      },
+      {
+        "word": "pulsa",
+        "count": 92
+      },
+      {
+        "word": "selamat",
+        "count": 85
+      },
+      {
+        "word": "paket",
+        "count": 80
+      },
+      {
+        "word": "promo",
+        "count": 77
+      },
+      {
+        "word": "tri",
+        "count": 73
+      },
+      {
+        "word": "pemenang",
+        "count": 71
+      },
+      {
+        "word": "resmi",
+        "count": 69
+      }
+    ],
+    "ham": [
+      {
+        "word": "nama1",
+        "count": 87
+      },
+      {
+        "word": "kalo",
+        "count": 38
+      },
+      {
+        "word": "jam",
+        "count": 38
+      },
+      {
+        "word": "teh",
+        "count": 31
+      },
+      {
+        "word": "besok",
+        "count": 29
+      },
+      {
+        "word": "maaf",
+        "count": 28
+      },
+      {
+        "word": "udah",
+        "count": 27
+      },
+      {
+        "word": "pake",
+        "count": 23
+      },
+      {
+        "word": "data",
+        "count": 21
+      },
+      {
+        "word": "mah",
+        "count": 20
+      },
+      {
+        "word": "kasih",
+        "count": 19
+      },
+      {
+        "word": "wkwk",
+        "count": 17
+      },
+      {
+        "word": "gais",
+        "count": 17
+      },
+      {
+        "word": "iya",
+        "count": 16
+      },
+      {
+        "word": "sih",
+        "count": 15
+      }
+    ]
+  }
+}

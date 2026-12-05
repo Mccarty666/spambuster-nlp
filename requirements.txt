@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+transformers
+accelerate
+datasets
+matplotlib
+wordcloud
+PySastrawi
+fastapi
+uvicorn
+streamlit
+requests
+python-telegram-bot
+python-dotenv

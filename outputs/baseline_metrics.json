@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Naive Bayes (TF-IDF)",
+    "accuracy": 98.25,
+    "precision": 97.41,
+    "recall": 99.12,
+    "f1_score": 98.26,
+    "test_samples": 228
+  },
+  {
+    "model": "Logistic Regression",
+    "accuracy": 98.25,
+    "precision": 99.11,
+    "recall": 97.37,
+    "f1_score": 98.23,
+    "test_samples": 228
+  },
+  {
+    "model": "Support Vector Machine (SVM)",
+    "accuracy": 99.56,
+    "precision": 100.0,
+    "recall": 99.12,
+    "f1_score": 99.56,
+    "test_samples": 228
+  }
+]
