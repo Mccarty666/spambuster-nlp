@@ -152,4 +152,4 @@ Setelah model selesai dilatih dan tersimpan di `models/indobert_spam/`, buka ter
 * **Riandra Fajar Putra Pratama** (2024071007)
 * **Reezqee Rascal Gultom** (2024071021)
 
-Program Studi Informatika — **Universitas Pembangunan Jaya**
+Program Studi Informatika — **Universitas Pembangunan Jaya**# Update log 1
