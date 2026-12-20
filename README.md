@@ -116,6 +116,12 @@ Pastikan dataset `dataset_sms_spam_v1.csv` sudah tersedia di dalam folder `data/
    python -m src.train_indobert
    ```
 
+4. **Generate Evaluasi Charts (Opsional)**
+   ```bash
+   python src/generate_charts.py
+   ```
+   Menghasilkan visualisasi metrik di folder `outputs/`.
+
 ---
 
 ## Menjalankan Aplikasi Prototipe
