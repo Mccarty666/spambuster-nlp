@@ -154,3 +154,4 @@ Setelah model selesai dilatih dan tersimpan di `models/indobert_spam/`, buka ter
 
 Program Studi Informatika — **Universitas Pembangunan Jaya**# Update log 1
 # Update log 2
+# Update log 3
