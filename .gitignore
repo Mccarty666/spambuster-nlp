@@ -9,3 +9,4 @@ models/
 .DS_Store
 Thumbs.db*.log
 *.swp
+.pytest_cache/
